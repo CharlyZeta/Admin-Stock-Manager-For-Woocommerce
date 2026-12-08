@@ -4,7 +4,10 @@
  * Plugin URI:        https://dualequipamientos.com
  * Description:       Omnichannel stock control with multi-location internal distribution (Showroom, Deposito 1, Deposito 2).
  * Version:           0.3.14
- * Author:            Google Deepmind Agent
+ * Author:            Gerardo Maidana
+ * Author URI:        https://github.com/CharlyZeta
+ * License:           GPL-2.0-or-later
+ * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:       dualstock-manager
  */
 
